@@ -1,0 +1,76 @@
+Node js
+ it is a js server-side runtime environment
+build by chrome v8 engine
+
+Features:-
+-asychronus & non-blocking
+-single-threaded event loop
+-high performance
+-cross platform
+-npm - node package manager
+-js everywhere
+-rich ecosysctem
+-built in modules
+
+Advantages:-
+-fast execution
+-real-time apps
+-single language for f & b
+-modular architecture
+-large community
+-scalability
+-json support
+
+
+Node modules:-
+1.core modules
+2.local modules
+3.third-party modules
+
+Core modules:-
+inbuilt, automatically install
+module-
+fs - file system (read/write files)
+http - create server and handle request
+path - work with file/directory paths
+url - parse urls
+os - get os info
+events - handle custome events
+
+
+fs
+to interact with files
+methods:-
+fs.mkdir - create folder
+fs.writeFile - write a file
+fs.appendFile - append data
+fs.readFile - read file
+fs.unlink - delete file
+fs.rmdir - remove folder
+
+
+writeFile and writeFileSync difference:-
+writeFile - asynchronus, non-blocking   
+writeFileSync - synchronus, blocking
+
+events(EventEmitter)
+-allows creation of custom events and listeners
+-methods:-  
+.on() - to listen to an event
+.emit() - to trigger an event
+
+Local modules:-
+-custom modules created & maintained by user
+-created using module.exports to expose data/functions
+-imported using require('./moduleName') to use in other files
+
+Third-party modules:-
+-created by community, available via npm 
+-install using npm install moduleName
+-popular modules:-
+-express - web framework
+-mongoose - mongodb object modeling
+-axios - http requests
+npm install express 
+
+
